@@ -1,5 +1,5 @@
 /* ==========================================================================
-   WARHEAD '85 (v1.0.2) — Interactive Boss Radar, OS Hydration & OST Player
+   WARHEAD '85 (v1.1.0) — Interactive Boss Radar, OS Hydration & OST Player
    Zero Dependencies · Progressive Enhancement
    ========================================================================== */
 
