@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.1.0",
   "updated": "2026-12-31",
   "platforms": {
     "macos": {
@@ -8,16 +8,16 @@
       "requirements": "macOS 12+ · arm64 & x86_64",
       "ready": true,
       "primary": {
-        "label": "DOWNLOAD .DMG (160.5 MB)",
-        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-macOS-universal.dmg",
-        "size": "160.5 MB",
-        "sha256": "14fc02b68363844df917eab02c8140eb3658b3e7b362d07a0a0c360363b718f4"
+        "label": "DOWNLOAD .DMG (154.9 MB)",
+        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.1.0/Warhead85-macOS-universal.dmg",
+        "size": "154.9 MB",
+        "sha256": "01d1c1c765ec1b8b029bfc2f07994ead762e7d4d6103a51f0efd695595df4194"
       },
       "secondary": {
-        "label": "Portable .ZIP (156.2 MB)",
-        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-macOS-universal.zip",
-        "size": "156.2 MB",
-        "sha256": "1ae3d020f4fb7e9d1838697d8b7599c2533b0564b10d6a68086b675bb15f82d8"
+        "label": "Portable .ZIP (150.0 MB)",
+        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.1.0/Warhead85-macOS-universal.zip",
+        "size": "150.0 MB",
+        "sha256": "15db69ac6fb0d73a49bca9c9fb7063e3f10a13410f4623e726626af6e1472dfd"
       },
       "command": "xattr -cr \"/Applications/Warhead 85.app\""
     },
@@ -27,10 +27,10 @@
       "requirements": "OpenGL 3.3+ · Portable Build",
       "ready": true,
       "primary": {
-        "label": "DOWNLOAD .ZIP (152.9 MB)",
-        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-Windows-x64.zip",
-        "size": "152.9 MB",
-        "sha256": "6b8b2e9ecdd4e7252943d8c053e2776851762b8bb70f58b5a52c5fe705d2a1f7"
+        "label": "DOWNLOAD .ZIP (146.5 MB)",
+        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.1.0/Warhead85-Windows-x64.zip",
+        "size": "146.5 MB",
+        "sha256": "4a08f7c0b7772d37fd1474e56cadc48524d1d66c42a4e872fd87610fe22d6282"
       }
     },
     "linux": {
@@ -39,10 +39,10 @@
       "requirements": "X11 / Wayland · OpenGL 3.3",
       "ready": true,
       "primary": {
-        "label": "DOWNLOAD .TAR.GZ (153.8 MB)",
-        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-Linux-x64.tar.gz",
-        "size": "153.8 MB",
-        "sha256": "394bcd4371c8fcfa85ce6eec9b11cd5fdfa8f68378a2586f4893f75b33d59310"
+        "label": "DOWNLOAD .TAR.GZ (147.5 MB)",
+        "file": "https://github.com/M1XXRON/warhead85/releases/download/v1.1.0/Warhead85-Linux-x64.tar.gz",
+        "size": "147.5 MB",
+        "sha256": "996d17a1969050cf6485717a7bcbd8040d20794735d7ee2475cbe9d390bd6e7e"
       },
       "command": "tar -xzf Warhead85-Linux-x64.tar.gz && cd Warhead85-Linux-x64 && ./run.sh"
     }
