@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WARHEAD '85 (v1.0.2) — 80s Action-Arcade Run &amp; Gun</title>
+  <meta name="description" content="WARHEAD '85 (v1.0.2) is a free standalone 2K Hi-Bit destructible 2D action-arcade run-and-gun game. 40 missions, 4 biomes, 8 three-phase bosses, 6 original heroes, 1–4P co-op &amp; 80s metal OST. Download for macOS, Windows &amp; Linux.">
+  <meta name="theme-color" content="#0A0B10">
+
+  <link rel="canonical" href="https://m1xxron.github.io/warhead85/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://m1xxron.github.io/warhead85/">
+  <meta property="og:title" content="WARHEAD '85 — Lock. Load. Liberate.">
+  <meta property="og:description" content="40-mission destructible 2D run-and-gun chaos. 4 Biomes. 8 Three-Phase Bosses. 6 Original Heroes. Free standalone download for macOS, Windows &amp; Linux.">
+  <meta property="og:image" content="https://m1xxron.github.io/warhead85/assets/og-banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WARHEAD '85 (v1.0.2) — 80s Action-Arcade Run &amp; Gun">
+  <meta name="twitter:description" content="Free standalone 2K Hi-Bit 2D action-arcade run-and-gun for macOS, Windows &amp; Linux. Zero DRM.">
+  <meta name="twitter:image" content="https://m1xxron.github.io/warhead85/assets/og-banner.jpg">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preload" as="font" href="assets/fonts/russo-one-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/chakra-petch-600.woff2" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Header (Primary CTA stays visible on mobile) -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#main" class="brand" aria-label="WARHEAD '85 Home">
+        <span class="brand-badge" aria-hidden="true">W85</span>
+        <span>WARHEAD <span class="brand-accent">'85</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#boss-radar">Boss Radar</a>
+        <a href="#download">Download</a>
+        <a href="#squad">The Squad</a>
+        <a href="#campaign">Campaign</a>
+        <a href="#specs">Specs</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="ver-pill">v1.0.2</span>
+        <button type="button" id="ostToggleBtn" class="ost-pill" aria-pressed="false" aria-label="Toggle 80s Metal Soundtrack Player">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          <span>OST</span>
+        </button>
+        <a href="#download" class="btn-primary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+          <span>DOWNLOAD</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ACTION SPLIT HERO + INTERACTIVE 3-PHASE BOSS THREAT RADAR -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-left">
+          <div class="version-chip">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>v1.0.2 // FREE STANDALONE BUILD</span>
+          </div>
+
+          <img
+            src="assets/warhead85-logo.webp"
+            alt="WARHEAD '85"
+            width="900"
+            height="438"
+            fetchpriority="high"
+            class="hero-logo"
+          >
+
+          <div>
+            <h1 class="hero-title">LOCK. LOAD. <span>LIBERATE.</span></h1>
+            <p class="hero-desc">
+              High-octane 2K Hi-Bit destructible 2D run-and-gun action. Smash through 40 missions, 4 explosive biomes, and 8 three-phase bosses in locked blast-door arenas—solo or 1–4P co-op with an original 80s metal OST.
+            </p>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#download" id="heroDownloadCta" class="btn-primary btn-primary-lg">
+              <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+              <span class="btn-primary-text">
+                <span class="btn-primary-title" id="heroCtaTitle">DOWNLOAD FREE</span>
+                <span class="btn-primary-sub" id="heroCtaSub">macOS · Windows · Linux — Free (~155 MB)</span>
+              </span>
+            </a>
+
+            <a href="#squad" class="btn-secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span>MEET THE SQUAD</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-val">40</div>
+              <div class="metric-label">Missions · 4 Biomes</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">8</div>
+              <div class="metric-label">3-Phase Bosses</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">1–4P</div>
+              <div class="metric-label">Local &amp; LAN Co-op</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val metric-val--mint">ZERO</div>
+              <div class="metric-label">DRM · Fullscreen</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive 3-Phase Boss Threat Radar -->
+        <div id="boss-radar">
+          <div class="radar-frame">
+            <div class="radar-head">
+              <span class="radar-kicker">
+                <span class="radar-dot" aria-hidden="true"></span>
+                <span>THREAT RADAR // 1 OF 8 THREE-PHASE BOSSES</span>
+              </span>
+              <span id="bossThreatBadge" class="threat-badge threat-badge--p2">RED CORE EXPOSED · 1.8x CRIT</span>
+            </div>
+
+            <div class="radar-hp-block">
+              <div class="radar-boss-row">
+                <div>
+                  <h2 class="radar-boss-name">OMEGA-MECH DREADNOUGHT</h2>
+                  <p id="bossPhaseSubtitle" class="radar-phase-sub">P2: NUCLEAR CORE EXPOSED</p>
+                </div>
+                <span id="bossHpLabel" class="radar-hp-val">HP 64%</span>
+              </div>
+
+              <div
+                id="bossHpBarWrap"
+                class="hp-track"
+                role="progressbar"
+                aria-label="Omega-Mech Dreadnought Health"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="64"
+              >
+                <div id="bossHpFill" class="hp-fill" style="width: 64%;"></div>
+                <span class="hp-notch hp-notch-33" aria-hidden="true"></span>
+                <span class="hp-notch hp-notch-66" aria-hidden="true"></span>
+              </div>
+              <div class="hp-scale">
+                <span>0%</span>
+                <span>33% OVERDRIVE</span>
+                <span>66% CORE</span>
+                <span>100%</span>
+              </div>
+            </div>
+
+            <div id="bossRadarPanel" role="tabpanel" aria-labelledby="tabPhase2" tabindex="0" class="radar-stage">
+              <div id="bossCoreGlow" class="radar-glow" style="background: radial-gradient(circle at 50% 52%, rgba(211,47,47,0.30), transparent 64%);" aria-hidden="true"></div>
+              <span class="bracket bracket-tl" aria-hidden="true"></span>
+              <span class="bracket bracket-tr" aria-hidden="true"></span>
+              <span class="bracket bracket-bl" aria-hidden="true"></span>
+              <span class="bracket bracket-br" aria-hidden="true"></span>
+
+              <img
+                id="bossSprite"
+                src="assets/bosses/omega-p2.webp"
+                alt="Omega-Mech Dreadnought Phase 2 sprite with exposed glowing red nuclear core"
+                width="512"
+                height="512"
+                fetchpriority="high"
+                class="boss-sprite"
+              >
+            </div>
+
+            <div class="radar-controls">
+              <div class="phase-tablist" role="tablist" aria-label="Omega-Mech Dreadnought combat phases">
+                <button type="button" role="tab" id="tabPhase1" class="boss-tab" aria-selected="false" tabindex="-1" data-phase="1">PHASE 1</button>
+                <button type="button" role="tab" id="tabPhase2" class="boss-tab" aria-selected="true" tabindex="0" data-phase="2">PHASE 2</button>
+                <button type="button" role="tab" id="tabPhase3" class="boss-tab" aria-selected="false" tabindex="-1" data-phase="3">PHASE 3</button>
+              </div>
+
+              <div class="radar-attacks">
+                <span>ATTACKS: <strong id="bossAttacks">Danger-Zone Barrage · Laser Lock-On</strong></span>
+                <a href="#campaign" class="radar-link">4 BIOMES &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hazard-line" aria-hidden="true"></div>
+
+    <!-- DOWNLOAD HUB (ALL 3 OS CARDS STATICALLY RENDERED WITH REAL R2 URLS & SHA-256) -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">DIRECT STANDALONE PACKAGES · ZERO LAUNCHERS</p>
+            <h2 class="section-title">DOWNLOAD WARHEAD '85 (v1.0.2)</h2>
+          </div>
+          <div class="trust-pill">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>SHA-256 VERIFIED · ZERO DRM · OFFLINE READY</span>
+          </div>
+        </div>
+
+        <div class="download-grid" id="downloadGrid">
+          <!-- macOS Universal -->
+          <article class="dl-card is-recommended" data-os="macos">
+            <span class="dl-detected-tag" hidden>RECOMMENDED FOR YOUR OS</span>
+            <div class="dl-head">
+              <div class="dl-os">
+                <span class="dl-icon-box" aria-hidden="true">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                </span>
+                <div>
+                  <h3 class="dl-title">macOS Universal</h3>
+                  <p class="dl-arch">Apple Silicon + Intel · .dmg</p>
+                </div>
+              </div>
+              <span class="dl-size-badge" data-field="size">160.5 MB</span>
+            </div>
+
+            <div class="dl-badges">
+              <span class="dl-badge-ok">SHA-256 VERIFIED</span>
+              <span class="dl-badge-meta">macOS 12+ · arm64 &amp; x86_64</span>
+            </div>
+
+            <a
+              href="https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-macOS-universal.dmg"
+              class="btn-primary dl-cta"
+              data-field="primary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+              <span>DOWNLOAD .DMG (160.5 MB)</span>
+            </a>
+
+            <a
+              href="https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-macOS-universal.zip"
+              class="dl-alt-link"
+              data-field="secondary"
+            >
+              Portable .ZIP (156.2 MB)
+            </a>
+
+            <div class="sha-box">
+              <code data-field="sha-short">sha256: 14fc02b68363...3b718f4</code>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="14fc02b68363844df917eab02c8140eb3658b3e7b362d07a0a0c360363b718f4"
+                data-label="macOS DMG SHA-256"
+              >COPY</button>
+            </div>
+
+            <p class="dl-howto">
+              <strong>How to run (Gatekeeper):</strong> Drag <code>Warhead 85.app</code> to Applications. First launch: Right-Click &rarr; Open, or run <code>xattr -cr "/Applications/Warhead 85.app"</code>.
+            </p>
+          </article>
+
+          <!-- Windows x64 -->
+          <article class="dl-card" data-os="windows">
+            <span class="dl-detected-tag" hidden>RECOMMENDED FOR YOUR OS</span>
+            <div class="dl-head">
+              <div class="dl-os">
+                <span class="dl-icon-box" aria-hidden="true">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                </span>
+                <div>
+                  <h3 class="dl-title">Windows x64</h3>
+                  <p class="dl-arch">Windows 10 / 11 · .zip</p>
+                </div>
+              </div>
+              <span class="dl-size-badge" data-field="size">152.9 MB</span>
+            </div>
+
+            <div class="dl-badges">
+              <span class="dl-badge-ok">SHA-256 VERIFIED</span>
+              <span class="dl-badge-meta">Portable Build · No Installer</span>
+            </div>
+
+            <a
+              href="https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-Windows-x64.zip"
+              class="btn-primary dl-cta"
+              data-field="primary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+              <span>DOWNLOAD .ZIP (152.9 MB)</span>
+            </a>
+
+            <div class="sha-box">
+              <code data-field="sha-short">sha256: 6b8b2e9ecdd4...5d2a1f7</code>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="6b8b2e9ecdd4e7252943d8c053e2776851762b8bb70f58b5a52c5fe705d2a1f7"
+                data-label="Windows ZIP SHA-256"
+              >COPY</button>
+            </div>
+
+            <p class="dl-howto">
+              <strong>How to run (SmartScreen):</strong> Extract archive and run <code>warhead85.exe</code>. If SmartScreen prompts, click <strong>More info &rarr; Run anyway</strong>.
+            </p>
+          </article>
+
+          <!-- Linux / SteamOS -->
+          <article class="dl-card" data-os="linux">
+            <span class="dl-detected-tag" hidden>RECOMMENDED FOR YOUR OS</span>
+            <div class="dl-head">
+              <div class="dl-os">
+                <span class="dl-icon-box" aria-hidden="true">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                </span>
+                <div>
+                  <h3 class="dl-title">Linux / SteamOS</h3>
+                  <p class="dl-arch">x64 &amp; Steam Deck · .tar.gz</p>
+                </div>
+              </div>
+              <span class="dl-size-badge" data-field="size">153.8 MB</span>
+            </div>
+
+            <div class="dl-badges">
+              <span class="dl-badge-ok">SHA-256 VERIFIED</span>
+              <span class="dl-badge-meta">Steam Deck Ready · OpenGL 3.3</span>
+            </div>
+
+            <a
+              href="https://github.com/M1XXRON/warhead85/releases/download/v1.0.2/Warhead85-Linux-x64.tar.gz"
+              class="btn-primary dl-cta"
+              data-field="primary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
+              <span>DOWNLOAD .TAR.GZ (153.8 MB)</span>
+            </a>
+
+            <div class="sha-box">
+              <code data-field="sha-short">sha256: 394bcd4371c8...3d59310</code>
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="394bcd4371c8fcfa85ce6eec9b11cd5fdfa8f68378a2586f4893f75b33d59310"
+                data-label="Linux TAR.GZ SHA-256"
+              >COPY</button>
+            </div>
+
+            <p class="dl-howto">
+              <strong>How to run (Linux / Deck):</strong> Unpack and launch <code>./run.sh</code> (includes <code>warhead85.desktop</code> for Steam Deck Gaming Mode).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 ORIGINAL HEROES -->
+    <section id="squad" class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">PICK YOUR STARTER · RESCUE CAGES TO SWAP OR FULL-HEAL</p>
+            <h2 class="section-title">6 ORIGINAL HEROES</h2>
+          </div>
+          <p class="section-note">
+            Every hero has dedicated <strong>HP &amp; Armor pools</strong>, a unique weapon gauge, silent melee stealth backstabs, and an i-frame Dodge Roll.
+          </p>
+        </div>
+
+        <div class="squad-grid">
+          <article class="hero-card">
+            <div class="hero-card-top">
+              <img src="assets/heroes/jack-hammer.webp" alt="Jack Hammer 2K pixel sprite" width="72" height="72" loading="lazy" class="hero-avatar">
+              <div class="hero-meta">
+                <span class="hero-role">Assault Gunner</span>
+                <h3 class="hero-name">JACK HAMMER</h3>
+                <span class="hero-pow">UNIT #01 · BALANCED</span>
+              </div>
+            </div>
+            <p class="hero-bio">Suppressive M60 Vulcan bursts with crouch bloom control, tactical knife backstabs, and frag cluster grenades.</p>
+            <div class="hero-loadout"><span>M60 Vulcan</span><span>Frag Cluster &times;4</span></div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card-top">
+              <img src="assets/heroes/duke-cannon.webp" alt="Duke Cannon 2K pixel sprite" width="72" height="72" loading="lazy" class="hero-avatar">
+              <div class="hero-meta">
+                <span class="hero-role">Heavy Ordnance</span>
+                <h3 class="hero-name">DUKE CANNON</h3>
+                <span class="hero-pow">UNIT #02 · SIEGE</span>
+              </div>
+            </div>
+            <p class="hero-bio">Thermal-tube bazooka rockets built to shatter brick pillboxes, paired with a 4-rocket homing salvo.</p>
+            <div class="hero-loadout"><span>M202 Bazooka</span><span>Homing Salvo &times;3</span></div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card-top">
+              <img src="assets/heroes/kira-blade.webp" alt="Kira Blade 2K pixel sprite" width="72" height="72" loading="lazy" class="hero-avatar">
+              <div class="hero-meta">
+                <span class="hero-role hero-role--cyan">Blade Infiltrator</span>
+                <h3 class="hero-name">KIRA BLADE</h3>
+                <span class="hero-pow">UNIT #03 · PARRY</span>
+              </div>
+            </div>
+            <p class="hero-bio">Cyber-kunoichi who deflects enemy bullets with katana stamina, throws silent knives, and phantom-dashes through fire.</p>
+            <div class="hero-loadout"><span>Deflect Katana</span><span>Phantom Dash &times;4</span></div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card-top">
+              <img src="assets/heroes/mack-blast.webp" alt="Mack Blast 2K pixel sprite" width="72" height="72" loading="lazy" class="hero-avatar">
+              <div class="hero-meta">
+                <span class="hero-role">Demolition Sapper</span>
+                <h3 class="hero-name">MACK BLAST</h3>
+                <span class="hero-pow">UNIT #04 · SAPPER</span>
+              </div>
+            </div>
+            <p class="hero-bio">High-arc anti-air sticky dynamite and the retro Boombox C4 decoy that lures patrols into chain-reaction ambushes.</p>
+            <div class="hero-loadout"><span>Sticky Dynamite</span><span>Boombox C4 &times;3</span></div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card-top">
+              <img src="assets/heroes/buck-saw.webp" alt="Buck Saw 2K pixel sprite" width="72" height="72" loading="lazy" class="hero-avatar">
+              <div class="hero-meta">
+                <span class="hero-role">CQB Breacher</span>
+                <h3 class="hero-name">BUCK SAW</h3>
+                <span class="hero-pow">UNIT #05 · BREACHER</span>
+              </div>
+            </div>
+            <p class="hero-bio">7-pellet riot shotgun, armor-shredding handheld chainsaw melee, and burning napalm Molotov cocktails.</p>
+            <div class="hero-loadout"><span>Riot Shotgun</span><span>Napalm Flask &times;4</span></div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card-top">
+              <img src="assets/heroes/ghost-eye.webp" alt="Ghost Eye 2K pixel sprite" width="72" height="72" loading="lazy" class="hero-avatar">
+              <div class="hero-meta">
+                <span class="hero-role hero-role--cyan">Recon Marksman</span>
+                <h3 class="hero-name">GHOST EYE</h3>
+                <span class="hero-pow">UNIT #06 · PRECISION</span>
+              </div>
+            </div>
+            <p class="hero-bio">Hold-to-charge armor-piercing rail sniper that punches through brick cover and calls down Orbital Airstrikes.</p>
+            <div class="hero-loadout"><span>AP Rail Sniper</span><span>Orbital Strike &times;3</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-ACT CAMPAIGN & SEMANTIC SPECS TABLE -->
+    <section id="campaign" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">40-MISSION STORY CAMPAIGN · 4 BIOMES · 4 DEPLOYMENT INTROS</p>
+            <h2 class="section-title">BIOMES &amp; 3-PHASE BOSSES</h2>
+          </div>
+          <p class="section-note">
+            Every Act features night searchlight raids, secret underground bunkers, and <strong>Locked Blast-Door Arenas</strong> with 8 multi-phase war machines.
+          </p>
+        </div>
+
+        <div class="biome-grid">
+          <article class="biome-card">
+            <span class="biome-act biome-act--jungle">ACT I · MISSIONS 1-1 — 1-10</span>
+            <h3 class="biome-name">Vietnam Jungle</h3>
+            <p class="biome-bosses">Iron Boar Guntruck · Viper War-Chopper</p>
+            <p class="biome-desc">Bamboo outposts, collapsing rope bridges, searchlight towers, and chopper rope-ladder drops.</p>
+          </article>
+
+          <article class="biome-card">
+            <span class="biome-act biome-act--alpine">ACT II · MISSIONS 2-1 — 2-10</span>
+            <h3 class="biome-name">Iron Peak Alpine</h3>
+            <p class="biome-bosses">Ironclad Tank MK-IV · Avalanche Drill-Mech</p>
+            <p class="biome-desc">Frozen cliffside pillboxes, blizzard blackout raids, cryo hazards, and siege-mode tank battles.</p>
+          </article>
+
+          <article class="biome-card">
+            <span class="biome-act biome-act--refinery">ACT III · MISSIONS 3-1 — 3-10</span>
+            <h3 class="biome-name">Midnight Refinery</h3>
+            <p class="biome-bosses">Flame-Barge Destroyer · Apocalypse Gunship</p>
+            <p class="biome-desc">Rain-slicked offshore derricks, chain-reaction oil pipelines, and furnace meltdown boss fights.</p>
+          </article>
+
+          <article class="biome-card">
+            <span class="biome-act biome-act--citadel">ACT IV · MISSIONS 4-1 — 4-10</span>
+            <h3 class="biome-name">Volcanic Citadel</h3>
+            <p class="biome-bosses">Goliath Rail-Cannon · Omega-Mech Dreadnought</p>
+            <p class="biome-desc">Obsidian-slate fortresses, glowing lava fissures, drop-pod breaches, and the 3-phase final showdown.</p>
+          </article>
+        </div>
+
+        <div id="specs" class="specs-card">
+          <div class="specs-head">
+            <h3 class="specs-title" id="specsTableHeading">SYSTEM REQUIREMENTS &amp; ENGINE</h3>
+            <span class="specs-tag">ODIN + RAYLIB 6.2 · 100% OFFLINE · INSTANT FULLSCREEN</span>
+          </div>
+          <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="specsTableHeading">
+            <table class="specs-table">
+              <caption>WARHEAD '85 minimum and recommended system requirements</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Component</th>
+                  <th scope="col">Minimum</th>
+                  <th scope="col">Recommended</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">OS</th>
+                  <td>macOS 12+ / Windows 10 x64 / Linux x64</td>
+                  <td>macOS 14+ / Windows 11 x64 / SteamOS 3+</td>
+                </tr>
+                <tr>
+                  <th scope="row">CPU / GPU</th>
+                  <td>Dual-core 2.0 GHz · OpenGL 3.3</td>
+                  <td>Quad-core / Apple Silicon (120+ FPS)</td>
+                </tr>
+                <tr>
+                  <th scope="row">RAM / Disk</th>
+                  <td>2 GB RAM · 300 MB Free Space</td>
+                  <td>4 GB RAM · 300 MB SSD</td>
+                </tr>
+                <tr>
+                  <th scope="row">Controls</th>
+                  <td>Keyboard (WASD / Arrows) + Mouse</td>
+                  <td>Keyboard or USB / Bluetooth Gamepad (1–4P)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-brand">WARHEAD '85</span>
+        <span>v1.0.2 // FREE STANDALONE BUILD</span>
+      </div>
+      <div>
+        <span>macOS Universal · Windows x64 · Linux / SteamOS</span>
+        &nbsp;&middot;&nbsp;
+        <span class="footer-credit">Made by Mishka</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lazy-loaded 80s Metal OST Mini-Bar (opens only when clicked) -->
+  <aside id="ostBar" class="ost-bar" aria-label="80s Metal Soundtrack Player" hidden>
+    <button type="button" id="ostPlayPause" class="ost-btn" aria-label="Play or pause track">PLAY</button>
+    <button type="button" id="ostNext" class="ost-btn" aria-label="Next track">NEXT</button>
+    <span id="ostTrackName" class="ost-track">01 · MAIN THEME</span>
+    <button type="button" id="ostClose" class="ost-btn" aria-label="Close OST player">&times;</button>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=4" defer></script>
+</body>
+</html>
